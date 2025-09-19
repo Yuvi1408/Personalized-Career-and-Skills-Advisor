@@ -1,0 +1,18 @@
+fastapi==0.95.2
+uvicorn[standard]==0.22.0
+python-multipart==0.0.6
+pydantic==1.10.9
+pdfminer.six==20221105
+spacy
+en-core-web-sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.5.0/en_core_web_sm-3.5.0.tar.gz
+tenacity==8.2.2
+google-cloud-firestore==2.11.1
+google-cloud-storage==2.9.0
+google-cloud-documentai==2.6.0
+google-cloud-bigquery==3.8.0
+requests==2.31.0
+python-dotenv==1.0.0
+pytest==7.4.0
+googletrans==4.0.0-rc1
+httpx
+beautifulsoup4==4.12.2

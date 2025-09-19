@@ -1,0 +1,16 @@
+# backend/app/routers/translate.py
+from fastapi import APIRouter
+from pydantic import BaseModel
+from ..services.translate_client import TranslateClient
+
+router = APIRouter(prefix="/translate", tags=["Translate"])
+translator = TranslateClient()
+
+class TranslateRequest(BaseModel):
+    text: str
+    target_language: str
+
+@router.post("/text")
+def translate_text(data: TranslateRequest):
+    translated = translator.translate_text(data.text, data.target_language)
+    return {"translated_text": translated}
